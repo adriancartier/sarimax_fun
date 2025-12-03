@@ -1,0 +1,23 @@
+{
+  "series_id": "series_1",
+  "target_variable": "target",
+  "exogenous_variables": [
+    "exog_var_1"
+  ],
+  "optimal_arima_order": {
+    "p": 1,
+    "d": 0,
+    "q": 0,
+    "notation": "SARIMA(1,0,0)"
+  },
+  "optimal_seasonal_order": {
+    "P": 0,
+    "D": 1,
+    "Q": 1,
+    "s": 4,
+    "notation": "(0,1,1,4)"
+  },
+  "full_notation": "SARIMA[1, 0, 0][0, 1, 1, 4]",
+  "aic_at_optimal": 3565.5998395131305,
+  "timestamp": "2025-12-02T18:09:29.943284"
+}

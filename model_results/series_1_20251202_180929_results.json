@@ -1,0 +1,151 @@
+{
+  "model_info": {
+    "series_id": "series_1",
+    "target_variable": "target",
+    "exogenous_variables": [
+      "exog_var_1"
+    ],
+    "model_type": "SARIMAX",
+    "model_order": "{'trend': 0, 'exog': 1, 'ar': 1, 'ma': 0, 'seasonal_ar': 0, 'seasonal_ma': 4, 'reduced_ar': 1, 'reduced_ma': 4, 'exog_variance': 0, 'measurement_variance': 0, 'variance': 1}",
+    "seasonal_order": null,
+    "optimal_parameters": {
+      "arima_order": [
+        1,
+        0,
+        0
+      ],
+      "seasonal_order": [
+        0,
+        1,
+        1,
+        4
+      ],
+      "aic_at_optimal": 3565.5998395131305,
+      "parameter_notation": {
+        "arima": {
+          "p": 1,
+          "d": 0,
+          "q": 0
+        },
+        "seasonal": {
+          "P": 0,
+          "D": 1,
+          "Q": 1,
+          "s": 4
+        }
+      }
+    },
+    "timestamp": "2025-12-02T18:09:29.943284"
+  },
+  "fit_statistics": {
+    "aic": 3565.5998395131305,
+    "bic": 3581.155351346462,
+    "log_likelihood": -1778.7999197565653,
+    "n_observations": 365,
+    "n_parameters": 4
+  },
+  "coefficients": {
+    "exog_var_1": {
+      "value": 0.30996254124020794,
+      "p_value": 0.5152661766818963,
+      "is_significant": false,
+      "interpretation": "For every 1 unit increase in exog_var_1, target changes by 0.3100 units (not statistically significant, p=0.5153)"
+    },
+    "ar.L1": {
+      "value": 0.6442803154215587,
+      "p_value": 3.567288946426119e-49,
+      "is_significant": true,
+      "interpretation": "Autoregressive parameter: ar.L1 = 0.6443 indicates the influence of past values"
+    },
+    "ma.S.L4": {
+      "value": -0.9637607993558849,
+      "p_value": 0.0,
+      "is_significant": true,
+      "interpretation": "Moving average parameter: ma.S.L4 = -0.9638 indicates the influence of past forecast errors"
+    },
+    "sigma2": {
+      "value": 1083.25468488266,
+      "p_value": 1.9425625281175926e-58,
+      "is_significant": true,
+      "interpretation": "Error variance parameter: sigma2 = 1083.2547"
+    }
+  },
+  "residual_statistics": {
+    "mean": 10.876655727819815,
+    "std": 108.17095444747999,
+    "min": -165.10024598728876,
+    "max": 1017.2564416965818,
+    "q25": -20.571960101197988,
+    "median": 1.5529009209152491,
+    "q75": 24.77062487027456,
+    "skewness": 8.08567134446295,
+    "kurtosis": 71.34983484504448
+  },
+  "data_summary": {
+    "target_variable": {
+      "mean": 997.1225653135862,
+      "std": 42.70643386704561,
+      "min": 787.2961736516106,
+      "max": 1114.2921692178002,
+      "n_observations": 365,
+      "date_range": {
+        "start": "2024-12-02 18:08:47.192455",
+        "end": "2025-12-01 18:08:47.192455"
+      }
+    },
+    "exog_var_1": {
+      "mean": 101.14594993996128,
+      "std": 4.419548774427596,
+      "min": 89.08847251550053,
+      "max": 112.06969210339122
+    }
+  },
+  "model_summary_text": "                                      SARIMAX Results                                      \n===========================================================================================\nDep. Variable:                              target   No. Observations:                  365\nModel:             SARIMAX(1, 0, 0)x(0, 1, [1], 4)   Log Likelihood               -1778.800\nDate:                             Tue, 02 Dec 2025   AIC                           3565.600\nTime:                                     18:09:29   BIC                           3581.155\nSample:                                 12-02-2024   HQIC                          3571.784\n                                      - 12-01-2025                                         \nCovariance Type:                               opg                                         \n==============================================================================\n                 coef    std err          z      P>|z|      [0.025      0.975]\n------------------------------------------------------------------------------\nexog_var_1     0.3100      0.476      0.651      0.515      -0.624       1.244\nar.L1          0.6443      0.044     14.740      0.000       0.559       0.730\nma.S.L4       -0.9638      0.021    -45.286      0.000      -1.005      -0.922\nsigma2      1083.2547     67.213     16.117      0.000     951.521    1214.989\n===================================================================================\nLjung-Box (L1) (Q):                   0.49   Jarque-Bera (JB):                36.06\nProb(Q):                              0.48   Prob(JB):                         0.00\nHeteroskedasticity (H):               0.77   Skew:                            -0.48\nProb(H) (two-sided):                  0.16   Kurtosis:                         4.21\n===================================================================================\n\nWarnings:\n[1] Covariance matrix calculated using the outer product of gradients (complex-step).",
+  "monthly_reports": [
+    {
+      "Month of": "2025-07",
+      "exog_var_1 Change (%)": "+6.71%\n(97.28 $\\rightarrow$ 103.81)",
+      "target Change": 16.546850983996706,
+      "Total target Change": 256145.253232269,
+      "Volume": 15480,
+      "Correlation": "$\\uparrow$ $\\uparrow$",
+      "target Change (%)": "1.67%"
+    },
+    {
+      "Month of": "2025-08",
+      "exog_var_1 Change (%)": "-3.21%\n(103.81 $\\rightarrow$ 100.48)",
+      "target Change": -6.444612763387568,
+      "Total target Change": -96914.08673582225,
+      "Volume": 15038,
+      "Correlation": "$\\downarrow$ $\\downarrow$",
+      "target Change (%)": "-0.64%"
+    },
+    {
+      "Month of": "2025-09",
+      "exog_var_1 Change (%)": "+0.03%\n(100.48 $\\rightarrow$ 100.51)",
+      "target Change": -8.932931029210977,
+      "Total target Change": -138076.31491851408,
+      "Volume": 15457,
+      "Correlation": "$\\uparrow$ $\\downarrow$",
+      "target Change (%)": "-0.89%"
+    },
+    {
+      "Month of": "2025-10",
+      "exog_var_1 Change (%)": "+4.06%\n(100.51 $\\rightarrow$ 104.59)",
+      "target Change": -12.973932110149008,
+      "Total target Change": -192961.2922742462,
+      "Volume": 14873,
+      "Correlation": "$\\uparrow$ $\\downarrow$",
+      "target Change (%)": "-1.31%"
+    },
+    {
+      "Month of": "2025-11",
+      "exog_var_1 Change (%)": "-0.92%\n(104.59 $\\rightarrow$ 103.62)",
+      "target Change": 46.458871019406956,
+      "Total target Change": 23136.517767664664,
+      "Volume": 498,
+      "Correlation": "$\\downarrow$ $\\uparrow$",
+      "target Change (%)": "4.75%"
+    }
+  ]
+}

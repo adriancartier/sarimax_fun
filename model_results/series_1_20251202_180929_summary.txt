@@ -1,0 +1,122 @@
+================================================================================
+SARIMAX Model Results Summary
+================================================================================
+
+Series ID: series_1
+Target Variable: target
+Exogenous Variables: exog_var_1
+Model Order: {'trend': 0, 'exog': 1, 'ar': 1, 'ma': 0, 'seasonal_ar': 0, 'seasonal_ma': 4, 'reduced_ar': 1, 'reduced_ma': 4, 'exog_variance': 0, 'measurement_variance': 0, 'variance': 1}
+Analysis Date: 2025-12-02T18:09:29.943284
+
+--------------------------------------------------------------------------------
+Optimal Parameters (Selected by Grid Search)
+--------------------------------------------------------------------------------
+ARIMA Order (p, d, q): (1, 0, 0)
+  - p (AR order): 1
+  - d (differencing): 0
+  - q (MA order): 0
+Seasonal Order (P, D, Q, s): (0, 1, 1, 4)
+  - P (seasonal AR order): 0
+  - D (seasonal differencing): 1
+  - Q (seasonal MA order): 1
+  - s (seasonal period): 4
+AIC at Optimal Parameters: 3565.60
+
+--------------------------------------------------------------------------------
+Model Fit Statistics
+--------------------------------------------------------------------------------
+AIC (Akaike Information Criterion): 3565.60
+BIC (Bayesian Information Criterion): 3581.16
+Log Likelihood: -1778.80
+Number of Observations: 365
+Number of Parameters: 4
+
+--------------------------------------------------------------------------------
+Model Coefficients
+--------------------------------------------------------------------------------
+
+exog_var_1:
+  Value: 0.309963
+  P-value: 0.515266
+  Significant: No
+  Interpretation: For every 1 unit increase in exog_var_1, target changes by 0.3100 units (not statistically significant, p=0.5153)
+
+ar.L1:
+  Value: 0.644280
+  P-value: 0.000000
+  Significant: Yes
+  Interpretation: Autoregressive parameter: ar.L1 = 0.6443 indicates the influence of past values
+
+ma.S.L4:
+  Value: -0.963761
+  P-value: 0.000000
+  Significant: Yes
+  Interpretation: Moving average parameter: ma.S.L4 = -0.9638 indicates the influence of past forecast errors
+
+sigma2:
+  Value: 1083.254685
+  P-value: 0.000000
+  Significant: Yes
+  Interpretation: Error variance parameter: sigma2 = 1083.2547
+
+--------------------------------------------------------------------------------
+Residual Statistics
+--------------------------------------------------------------------------------
+Mean: 10.876656
+Standard Deviation: 108.170954
+Min: -165.100246
+Max: 1017.256442
+25th Percentile: -20.571960
+Median: 1.552901
+75th Percentile: 24.770625
+Skewness: 8.085671
+Kurtosis: 71.349835
+
+--------------------------------------------------------------------------------
+Data Summary Statistics
+--------------------------------------------------------------------------------
+
+target_variable:
+  mean: 997.1225653135862
+  std: 42.70643386704561
+  min: 787.2961736516106
+  max: 1114.2921692178002
+  n_observations: 365
+  date_range:
+    start: 2024-12-02 18:08:47.192455
+    end: 2025-12-01 18:08:47.192455
+
+exog_var_1:
+  mean: 101.14594993996128
+  std: 4.419548774427596
+  min: 89.08847251550053
+  max: 112.06969210339122
+
+--------------------------------------------------------------------------------
+Full Model Summary
+--------------------------------------------------------------------------------
+                                      SARIMAX Results                                      
+===========================================================================================
+Dep. Variable:                              target   No. Observations:                  365
+Model:             SARIMAX(1, 0, 0)x(0, 1, [1], 4)   Log Likelihood               -1778.800
+Date:                             Tue, 02 Dec 2025   AIC                           3565.600
+Time:                                     18:09:29   BIC                           3581.155
+Sample:                                 12-02-2024   HQIC                          3571.784
+                                      - 12-01-2025                                         
+Covariance Type:                               opg                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+exog_var_1     0.3100      0.476      0.651      0.515      -0.624       1.244
+ar.L1          0.6443      0.044     14.740      0.000       0.559       0.730
+ma.S.L4       -0.9638      0.021    -45.286      0.000      -1.005      -0.922
+sigma2      1083.2547     67.213     16.117      0.000     951.521    1214.989
+===================================================================================
+Ljung-Box (L1) (Q):                   0.49   Jarque-Bera (JB):                36.06
+Prob(Q):                              0.48   Prob(JB):                         0.00
+Heteroskedasticity (H):               0.77   Skew:                            -0.48
+Prob(H) (two-sided):                  0.16   Kurtosis:                         4.21
+===================================================================================
+
+Warnings:
+[1] Covariance matrix calculated using the outer product of gradients (complex-step).
