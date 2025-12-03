@@ -335,8 +335,8 @@ with open('model_results/series_1_20240101_120000_optimal_parameters.json', 'r')
 
 The SARIMAX model uses a grid search to find optimal parameters:
 
-- **ARIMA order (p, d, q)**: Range from 0 to 1 for each parameter
-- **Seasonal order (P, D, Q, s)**: Range from 0 to 1 for seasonal parameters, with s=7 for weekly seasonality
+- **ARIMA order (p, d, q)**: Range from 0 to 2 for each parameter
+- **Seasonal order (P, D, Q, s)**: Range from 0 to 2 for seasonal parameters, with s=7 for weekly seasonality
 - **Selection criterion**: AIC (Akaike Information Criterion)
 
 ## Understanding Key Parameters
